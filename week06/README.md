@@ -98,8 +98,6 @@ docker run -d -p 8083:5000 --name custom -e THEME_COLOR="#16a34a" guestbook:cust
 
 Redis 없이 실행하면 방명록 내용은 프로세스 메모리에 저장된다. 이 상태에서 컨테이너를 재시작하면 글이 사라진다.
 
-## 추가할 기록
+## 확인한 기록
 
-- [ ] GHCR push 성공과 이미지 주소 확인
 - [x] 재빌드 시 CACHED 출력 확인
-- [ ] 친구 이미지 실행 화면 캡처
