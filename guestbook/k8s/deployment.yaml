@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: ghcr.io/towa-kuon/guestbook:005a532
+          image: ghcr.io/towa-kuon/guestbook:7f75d6d
           ports:
             - containerPort: 5000
           envFrom:
