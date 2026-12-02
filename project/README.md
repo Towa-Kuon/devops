@@ -7,7 +7,7 @@
 - 증상: 붙여넣은 명령 실행 안 됨.
 - 확인: `bash <<'EOF'` 줄에 `ParserError` 뜸.
 - 원인: Bash용 `<<` 문법을 PowerShell에 입력함.
-- 조치: 도움받아 `wsl bash -lc` 방식으로 다시 실행.
+- 조치: `wsl bash -lc` 방식으로 다시 실행.
 - 결과: minikube 시작됨.
 
 ## port-forward 끊김
